@@ -50,6 +50,6 @@ to real biological datasets.
 
 ## Author
 
-Andiswa Mawelela
+Welile Mawelela
 
 BSc Biology & Chemistry Student
